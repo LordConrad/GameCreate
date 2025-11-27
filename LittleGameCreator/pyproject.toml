@@ -1,0 +1,10 @@
+[project]
+name = "LittleGameCreator"
+version = "0.1.0"
+description = "Really simple LittleGameCreator"
+authors = [{name="LordConrad"}]
+dependencies = ["pygame"]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
